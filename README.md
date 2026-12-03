@@ -4,9 +4,9 @@
 
 **专为一人公司（One-Person Company）与超级个体打造的全模态桌面端 AI 生产力工作台**
 
-[![Release](https://shields.io)](#-下载与安装)
-[![Platform](https://shields.io)](#-下载与安装)
-[![Local & Cloud](https://shields.io)](#-核心功能亮点)
+[![Release](https://img.shields.io)](#-下载与安装)
+[![Platform](https://img.shields.io)](#-下载与安装)
+[![Local & Cloud](https://img.shields.io)](#-核心功能亮点)
 
 
 [下载安装](#-下载与安装) • [界面预览](#-界面预览) • [核心功能亮点](#-核心功能亮点) • [快速上手指南](#-快速上手指南)
