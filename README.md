@@ -4,11 +4,9 @@
 
 **专为一人公司（One-Person Company）与超级个体打造的全模态桌面端 AI 生产力工作台**
 
-<a href="#-下载与安装"><img src="docs/images/badge-release.svg" alt="Release v1.0.0" /></a>
-<a href="#-下载与安装"><img src="docs/images/badge-platform.svg" alt="Platform macOS | Windows" /></a>
-<a href="#-核心功能亮点"><img src="docs/images/badge-engine.svg" alt="Engine Ollama + Cloud AI" /></a>
-
-
+<a href="#-下载与安装"><img src="https://img.shields.io/badge/Desktop-Workstation-blue?style=flat-square" alt="Desktop Workstation" /></a>
+<a href="#-下载与安装"><img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows-2ea44f?style=flat-square" alt="Platform macOS | Windows" /></a>
+<a href="#-核心功能亮点"><img src="https://img.shields.io/badge/Engine-Local%20%2B%20Cloud%20AI-8a2be2?style=flat-square" alt="Engine Ollama + Cloud AI" /></a>
 
 [下载安装](#-下载与安装) • [界面预览](#-界面预览) • [核心功能亮点](#-核心功能亮点) • [快速上手指南](#-快速上手指南)
 
