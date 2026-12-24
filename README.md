@@ -37,10 +37,10 @@
 | **macOS** (Apple Silicon) | [`rich-ai-opc-1.0.1.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1.dmg") | macOS 12.0 及以上 |
 | **Windows** (64-bit) | [`rich-ai-opc-1.0.1-setup.exe`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1-setup.exe "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1-setup.exe") | Windows 10 / 11 (64-bit) |
 
-> [!IMPORTANT]
-> **🍎 macOS 用户必看（解决首次打开提示“已损坏，无法打开”）：**
+> [!CAUTION]
+> **🔴 🍎 macOS 用户必看（解决首次打开提示“已损坏，无法打开”）：**
 >
-> 由于独立开源项目暂未接入 Apple 商业签名公证，macOS 会默认拦截从浏览器下载的应用（并非安装包损坏）。请按以下 **3 步**操作即可正常打开：
+> 由于独立开源项目暂未接入 Apple 商业签名公证，macOS 会默认拦截从浏览器下载的应用（**并非安装包损坏**）。请按以下 **3 步**操作即可正常打开：
 > 1. 双击 `.dmg` 文件，将 **`rich-ai-opc.app`** 拖入 **`应用程序 (Applications)`** 文件夹；
 > 2. 打开 macOS 自带的 **`终端 (Terminal)`**，复制并粘贴运行以下命令（输入电脑开机密码后按回车，输入密码时屏幕不显示字符属正常现象）：
 >    ```bash
