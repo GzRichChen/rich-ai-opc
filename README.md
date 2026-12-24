@@ -39,17 +39,23 @@
 
 ---
 
-## 🖼️ 界面预览
+## 🖼 界面预览
 
-| 🧩 AI 流程设计中心 (DAG Orchestrator) | 📚 AI 文档中心 (本地向量知识库) |
+| 💬 AI 工作台（多技能协同与一键交付 Office） | 🧩 AI 流程设计中心（DAG 零代码编排） |
 | :---: | :---: |
-| <img src="docs/images/02-dag-orchestrator.png" alt="AI流程设计中心" width="100%" /> | <img src="docs/images/03-document-center.png" alt="AI文档中心" width="100%" /> |
-| 可视化编排工作流节点，支持 **AI 一键编排**、参数智能补全与多技能串联 | 统一管理本地生成的图像、视频、音频、PDF 与 Office 资产，支持 AI 自动归类与关联分析 |
+| ![AI工作台](docs/images/02-ai-workbench.png) | ![AI流程设计中心](docs/images/02-dag-orchestrator.png) |
+| 支持 `@技能` 联想调用与本地知识库挂载，一句话自动生成 15 页商务科技风 PPTX 并直接落盘交付 | 可视化拖拽与 **AI 一键编排**工作流节点，支持文生图、图生视频、多角色配音与参数智能补全 |
 
-| 📢 AI 自媒体中心 (多平台矩阵发布) | 💬 个人微信 ClawBot 远程指令通道 |
+| 📚 AI 文档中心（全模态资产与智能归类） | 📢 AI 自媒体中心（多平台矩阵创作分发） |
 | :---: | :---: |
-| <img src="docs/images/04-media-matrix.png" alt="AI自媒体中心" width="100%" /> | <img src="docs/images/05-wechat-clawbot.png" alt="微信ClawBot远程指令" width="100%" /> |
-| 输入灵感主题由大模型一键生成推文与配图，支持多账号矩阵一键分发 | 基于官方 iLink Bot 协议直连，**无需公网域名与内网穿透**，手机微信发消息即可远程驱动电脑干活 |
+| ![AI文档中心](docs/images/03-document-center.png) | ![AI自媒体中心](docs/images/04-media-matrix.png) |
+| 统一沉淀本地生成的图片、视频、音频、PDF 与 Office 资产，支持 **AI 一键归类**与跨文档关联分析 | 输入灵感一键生成黄金钩子短视频口播脚本、配图与分镜视频，支持多账号矩阵分发 |
+
+| 📬 AI 消息中心（多邮箱聚合与智能分拣） | 📱 个人微信 ClawBot 远程指令通道 |
+| :---: | :---: |
+| ![AI消息中心](docs/images/06-mail-center.png) | ![微信ClawBot远程指令](docs/images/05-wechat-clawbot.png) |
+| 自动聚合多邮箱收件箱，AI 智能分拣重点提醒、商务合作与账单并生成处理建议方案 | 基于官方 iLink Bot 协议直连，**无需公网域名与内网穿透**，手机微信发消息即可远程驱动电脑干活 |
+
 
 ---
 
