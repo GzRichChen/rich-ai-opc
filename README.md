@@ -34,8 +34,8 @@
 
 | 操作系统 | 安装包格式 | 系统要求 |
 | :--- | :--- | :--- |
-| **macOS** (Apple Silicon / Intel) | [`rich-ai-opc-1.0.0.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.0/rich-ai-opc-1.0.0.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.0/rich-ai-opc-1.0.0.dmg") | macOS 12.0 及以上 |
-| **Windows** | `Rich-AI-OPC-Setup-1.0.0.exe` | Windows 10 / 11 (64-bit) |
+| **macOS** (Apple Silicon) | [`rich-ai-opc-1.0.1.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.0/rich-ai-opc-1.0.0.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1.dmg") | macOS 12.0 及以上 |
+| **Windows** (64-bit) | [`rich-ai-opc-1.0.1-setup.exe`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.0/rich-ai-opc-1.0.1-setup.exe "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1-setup.exe") | Windows 10 / 11 (64-bit) |
 
 ---
 
