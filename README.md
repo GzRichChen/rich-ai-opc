@@ -37,16 +37,33 @@
 | **macOS** (Apple Silicon) | [`rich-ai-opc-1.0.2.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2.dmg") | macOS 12.0 及以上 |
 | **Windows** (64-bit) | [`rich-ai-opc-1.0.2-setup.exe`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2-setup.exe "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2-setup.exe") | Windows 10 / 11 (64-bit) |
 
+### 🪟 Windows 用户安装必看
+
+> [!IMPORTANT]
+> **解决首次安装提示「Windows 已保护你的电脑」：**
+>
+> 由于独立开源项目暂未购买商业 EV 代码签名证书，Windows Defender SmartScreen 首次运行时会拦截未知发布者应用（**软件纯本地运行、硬件级加密凭证，安全无毒**）。请按以下 **3 步**放行安装：
+>
+> 1. 双击运行 **`rich-ai-opc-1.0.2-setup.exe`** 安装包，弹出蓝色 **「Windows 已保护你的电脑」** 拦截窗口；
+> 2. 若界面只显示 **「不运行」** 按钮，请先点击左侧的 **「更多信息」** 展开隐藏选项；
+> 3. 点击右下角的 **「仍要运行」** 按钮，即可正常完成安装（仅首次安装需要确认一次）。
+
+---
+
+### 🍎 macOS 用户安装必看
+
 > [!CAUTION]
-> **🔴 🍎 macOS 用户必看（解决首次打开提示“已损坏，无法打开”）：**
+> **解决首次打开提示「已损坏，无法打开」：**
 >
 > 由于独立开源项目暂未接入 Apple 商业签名公证，macOS 会默认拦截从浏览器下载的应用（**并非安装包损坏**）。请按以下 **3 步**操作即可正常打开：
+>
 > 1. 双击 `.dmg` 文件，将 **`rich-ai-opc.app`** 拖入 **`应用程序 (Applications)`** 文件夹；
 > 2. 打开 macOS 自带的 **`终端 (Terminal)`**，复制并粘贴运行以下命令（输入电脑开机密码后按回车，输入密码时屏幕不显示字符属正常现象）：
 >    ```bash
 >    sudo xattr -rd com.apple.quarantine /Applications/rich-ai-opc.app
 >    ```
 > 3. 完成后回到「应用程序」双击图标即可正常启动（仅首次安装需要执行一次）。
+
 
 ---
 
