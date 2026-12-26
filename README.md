@@ -30,12 +30,12 @@
 
 本项目直接提供编译打包好的桌面客户端安装包，无需配置任何开发环境，下载即用：
 
-👉 **[前往 GitHub Releases 页面下载最新 v1.0.1 安装包](../../releases)**
+👉 **[前往 GitHub Releases 页面下载最新 v1.0.2 安装包](../../releases)**
 
 | 操作系统 | 安装包格式 | 系统要求 |
 | :--- | :--- | :--- |
-| **macOS** (Apple Silicon) | [`rich-ai-opc-1.0.1.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1.dmg") | macOS 12.0 及以上 |
-| **Windows** (64-bit) | [`rich-ai-opc-1.0.1-setup.exe`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1-setup.exe "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.1/rich-ai-opc-1.0.1-setup.exe") | Windows 10 / 11 (64-bit) |
+| **macOS** (Apple Silicon) | [`rich-ai-opc-1.0.2.dmg`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2.dmg "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2.dmg") | macOS 12.0 及以上 |
+| **Windows** (64-bit) | [`rich-ai-opc-1.0.2-setup.exe`](https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2-setup.exe "https://github.com/GzRichChen/rich-ai-opc/releases/download/v1.0.2/rich-ai-opc-1.0.2-setup.exe") | Windows 10 / 11 (64-bit) |
 
 > [!CAUTION]
 > **🔴 🍎 macOS 用户必看（解决首次打开提示“已损坏，无法打开”）：**
